@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "GlobalPayments.Client": {
+      "commandName": "Project"
+    },
+    "Send Croatian sample": {
+      "commandName": "Project",
+      "commandLineArgs": "--input \"$(ProjectDir)..\\..\\samples\\sample-input-hr.bin\" --wait-for-server 30"
+    },
+    "Send ASCII sample": {
+      "commandName": "Project",
+      "commandLineArgs": "--input \"$(ProjectDir)..\\..\\samples\\sample-input-ascii.bin\" --wait-for-server 30"
+    }
+  }
+}

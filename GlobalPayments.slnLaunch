@@ -1,0 +1,32 @@
+[
+  {
+    "Name": "Server + Croatian sample",
+    "Projects": [
+      {
+        "Path": "src\\GlobalPayments.Server\\GlobalPayments.Server.csproj",
+        "Action": "Start",
+        "DebugTarget": "GlobalPayments.Server"
+      },
+      {
+        "Path": "src\\GlobalPayments.Client\\GlobalPayments.Client.csproj",
+        "Action": "Start",
+        "DebugTarget": "Send Croatian sample"
+      }
+    ]
+  },
+  {
+    "Name": "Server + ASCII sample",
+    "Projects": [
+      {
+        "Path": "src\\GlobalPayments.Server\\GlobalPayments.Server.csproj",
+        "Action": "Start",
+        "DebugTarget": "GlobalPayments.Server"
+      },
+      {
+        "Path": "src\\GlobalPayments.Client\\GlobalPayments.Client.csproj",
+        "Action": "Start",
+        "DebugTarget": "Send ASCII sample"
+      }
+    ]
+  }
+]

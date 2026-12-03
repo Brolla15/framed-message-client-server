@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GlobalPayments.Client/GlobalPayments.Client.csproj" />
+    <Project Path="src/GlobalPayments.Protocol/GlobalPayments.Protocol.csproj" />
+    <Project Path="src/GlobalPayments.Server/GlobalPayments.Server.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GlobalPayments.Tests/GlobalPayments.Tests.csproj" />
+  </Folder>
+</Solution>
